@@ -1,4 +1,4 @@
-package pager
+package pagemanager
 
 import (
 	"encoding/binary"
